@@ -1,0 +1,13 @@
+{
+ "subject_regex": "/((?:AEX|TWT)-\\d+)\\.snirf$",
+ "group_regex": "/(AEX|TWT)-\\d+\\.snirf$",
+ "subjects_expected": 61,
+ "subjects_evidence": "One SNIRF file per participant (Snirf-data/AEX-01..31, TWT-01..30); the release table 'Data for analyses/questionnaires.csv' has 61 rows whose Sub column equals the 61 file stems; behaviour tables give Batch AEX/TWT.",
+ "task": "selftouch",
+ "events_note": "Every marker in the source files has duration 5 s. Touch_object occurs only in the AEX batch; Touch_twt, Instructions_twt and Video_start only in the TWT batch.",
+ "not_converted_note": "Also in the release and not converted: 'Data for analyses/' tables used for the mixed models (HbO/HbR per contrast, behaviour and pleasantness ratings) and questionnaires.csv (per-participant AQ, MAIA and PDI scores), and the stimulus video 'Aquarium Video/Sequenza 01.mp4'.",
+ "participants_note": [
+  "Participants come in two batches, AEX (31) and TWT (30), given in the group column; the release does not state whether any person took part in both, and its tables treat each code as a separate participant.",
+  "Questionnaire scores (AQ, MAIA, PDI) are in the release's questionnaires.csv and are not copied into participants.tsv."
+ ]
+}

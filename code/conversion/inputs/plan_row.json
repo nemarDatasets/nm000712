@@ -1,0 +1,18 @@
+{
+ "id": "osf_rmafj",
+ "cid": "osf:rmafj",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "37.54",
+ "participants": "unknown",
+ "format": "snirf",
+ "device": "unknown",
+ "licence": "CC-BY-SA-4.0",
+ "size_gb": "1.44",
+ "n_files": "73",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/rmafj",
+ "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)"
+}

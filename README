@@ -55,3 +55,9 @@ When we touch ourselves, the intuitive expectation based on our daily experience
 
 - no associated paper identified.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/osf_rmafj/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/qc/: unit check OK; channel layout VARIES, 0 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.1093/oxfordhb/9780198827474.013.41

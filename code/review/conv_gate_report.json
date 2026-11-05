@@ -1,0 +1,44 @@
+{
+ "id": "osf_rmafj",
+ "cid": "osf:rmafj",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 1831,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 1281,
+   "warning:JSON_KEY_RECOMMENDED": 550
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 61,
+  "ok": 61,
+  "data_exact": 61,
+  "n_times_ok": 61,
+  "time_equal": 61,
+  "mne_ok": 61
+ },
+ "events": {
+  "expected": 8459,
+  "tsv": 8459,
+  "src_stim_rows": 8459,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 372,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 372,
+ "bytes": 879193900,
+ "subjects": 61,
+ "hours": 37.54,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

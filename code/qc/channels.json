@@ -1,0 +1,64 @@
+{
+ "id": "osf_rmafj",
+ "qc_version": "qc-1",
+ "n_recordings": 61,
+ "n_read": 61,
+ "channels_per_recording": {
+  "48": 61
+ },
+ "n_subjects": 61,
+ "recordings_per_subject": {
+  "1": 61
+ },
+ "channels_per_subject_max": {
+  "48": 61
+ },
+ "sources_used": {
+  "10": 61
+ },
+ "detectors_used": {
+  "8": 61
+ },
+ "sd_pairs": {
+  "24": 61
+ },
+ "wavelengths": {
+  "760.5,841": 42,
+  "759,840": 19
+ },
+ "channel_types_total": {
+  "raw": 2928
+ },
+ "channel_type_sets": {
+  "raw:48": 61
+ },
+ "short_pairs": {
+  "0": 61
+ },
+ "short_how": {
+  "2D distance < 15 mm": 61
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [],
+ "n_outlier_recordings": 0,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 2928,
+  "pct_channels_flat_gt50": 8.333,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 8.333,
+  "sci_median_of_recordings": 0.984501,
+  "cardiac_frac_median_of_recordings": 0.0801933,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [
+  "wavelength sets vary: {\"760.5,841\": 42, \"759,840\": 19}"
+ ],
+ "layout_verdict": "VARIES",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

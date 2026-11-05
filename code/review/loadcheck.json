@@ -1,0 +1,1743 @@
+{
+ "id": "osf_rmafj",
+ "n_files": 61,
+ "checked": 61,
+ "files": [
+  {
+   "file": "sub-AEX01/nirs/sub-AEX01_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 25410,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.034968523443095784
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX02/nirs/sub-AEX02_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 26115,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11968053532245382
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX03/nirs/sub-AEX03_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 23664,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12763051682181423
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX04/nirs/sub-AEX04_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 23847,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09112692211488113
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX05/nirs/sub-AEX05_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 25211,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.011204378110400749
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX06/nirs/sub-AEX06_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 9.999999999999998,
+   "n_times": 23960,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.010992420907066657
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX07/nirs/sub-AEX07_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 9.999999999999998,
+   "n_times": 24679,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0341979801847409
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX08/nirs/sub-AEX08_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 25676,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.012356550522513336
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX09/nirs/sub-AEX09_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 23778,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.008563212824423124
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX10/nirs/sub-AEX10_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 9.999999999999998,
+   "n_times": 23274,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0198791376554076
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX11/nirs/sub-AEX11_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 23853,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1279051660134476
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX12/nirs/sub-AEX12_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 9.999999999999998,
+   "n_times": 24844,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009829694078894394
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX13/nirs/sub-AEX13_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 27497,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07079003386586954
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX14/nirs/sub-AEX14_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 30116,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01539458260112457
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX15/nirs/sub-AEX15_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 23997,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009602323702797693
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX16/nirs/sub-AEX16_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 24794,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.005163537894828294
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX17/nirs/sub-AEX17_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 22990,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03135831173078006
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX18/nirs/sub-AEX18_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 24070,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.020582546428732904
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX19/nirs/sub-AEX19_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 25504,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.014234829275032952
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX20/nirs/sub-AEX20_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 25227,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.020188853092288083
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX21/nirs/sub-AEX21_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 24375,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03168333060937322
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX22/nirs/sub-AEX22_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 23957,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00257871613002518
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX23/nirs/sub-AEX23_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 24146,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00496824214957055
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX24/nirs/sub-AEX24_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 9.999999999999998,
+   "n_times": 25719,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.034312422764495906
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX25/nirs/sub-AEX25_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 24396,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03644252304691711
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX26/nirs/sub-AEX26_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 25176,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03547199634169324
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX27/nirs/sub-AEX27_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 25422,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.010560578203535448
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX28/nirs/sub-AEX28_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 25078,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.010684177220340329
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX29/nirs/sub-AEX29_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 25017,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 179,
+   "annotations": 179,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009234595181182826
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX30/nirs/sub-AEX30_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 24853,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.048429844758136234
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-AEX31/nirs/sub-AEX31_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: AEX"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 22860,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 178,
+   "annotations": 178,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02674084001136384
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT01/nirs/sub-TWT01_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 20389,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.015048202664987567
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT02/nirs/sub-TWT02_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 20490,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.026049788844385132
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT03/nirs/sub-TWT03_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 22177,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0336928557901883
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT04/nirs/sub-TWT04_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 19785,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.024977078741145894
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT05/nirs/sub-TWT05_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 19551,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03764026900426251
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT06/nirs/sub-TWT06_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.000000000000002,
+   "n_times": 19117,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.025460782616925172
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT07/nirs/sub-TWT07_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 20179,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.007775861218658089
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT08/nirs/sub-TWT08_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 20747,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.7928339209194091
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT09/nirs/sub-TWT09_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 18973,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10711287914268916
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT10/nirs/sub-TWT10_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 19811,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.010375948516388877
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT11/nirs/sub-TWT11_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 18970,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02969358861004361
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT12/nirs/sub-TWT12_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 17631,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.024116503290125893
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT13/nirs/sub-TWT13_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 18760,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.015078703018863542
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT14/nirs/sub-TWT14_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 19155,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09089947205362423
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT15/nirs/sub-TWT15_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 18677,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09411453884551305
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT16/nirs/sub-TWT16_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 18310,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06675408568306274
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT17/nirs/sub-TWT17_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 22066,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.014393584904025808
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT18/nirs/sub-TWT18_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 18946,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07164909702924786
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT19/nirs/sub-TWT19_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 18211,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03139336821871995
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT20/nirs/sub-TWT20_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 19263,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.006082136835924971
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT21/nirs/sub-TWT21_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 20108,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05324693778983309
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT22/nirs/sub-TWT22_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 19254,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02620845469727344
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT23/nirs/sub-TWT23_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 18890,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.055383237728415344
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT24/nirs/sub-TWT24_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 19050,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05691977956458113
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT25/nirs/sub-TWT25_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 19978,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01663511565177639
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT26/nirs/sub-TWT26_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 18846,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07237543484194918
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT27/nirs/sub-TWT27_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 18899,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04916376628072683
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT28/nirs/sub-TWT28_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 18373,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009710684658683006
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT29/nirs/sub-TWT29_task-selftouch_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 18629,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.014748997603646646
+   },
+   "wavelengths": [
+    759.0,
+    840.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-TWT30/nirs/sub-TWT30_task-selftouch_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\ngroup: TWT"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 10.0,
+   "n_times": 18687,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 98,
+   "annotations": 98,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02013547195341931
+   },
+   "wavelengths": [
+    760.0,
+    841.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 2928
+ },
+ "sfreqs": [
+  9.999999999999998,
+  10.0,
+  10.000000000000002
+ ],
+ "annotations_total": 8459,
+ "verdict": "LOAD_OK",
+ "seconds": 36.1
+}
