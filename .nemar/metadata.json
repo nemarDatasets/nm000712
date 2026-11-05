@@ -1,41 +1,16 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 participants performing a self-touch task, aimed at understanding how touching and touched body parts interact in the perception of self-touch. Data are provided in BIDS-NIRS format (SNIRF, continuous-wave intensity at 760 and 841 nm) with event markers for touch conditions (active, other, self, object). It is a BIDS conversion of a public OSF release.",
+  "methods_description": "Continuous-wave fNIRS recorded at 760 and 841 nm with a 2-D probe layout. Participants came in two batches (AEX, n=31; TWT, n=30) and performed a self-touch task with 5 s event markers. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Adam Enmalm": {},
     "Trinh Nguyen": {},
     "Rebecca Boehme": {}
   },
-  "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
-  "license": "CC-BY-SA-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "resource_type_specific": "fNIRS Dataset",
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000712",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000712",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "sizes": [
-    "838 MB (62 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv"
-  ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 participants performing a self-touch task. It investigates touching-touched interactions, namely why self-touch is perceived as less intense than touch applied by others, and how the active touching and passive touched body parts contribute to the percept. Data are raw continuous-wave SNIRF recordings in BIDS-NIRS format, with event markers for touch conditions (self, other, active, object).",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 841 nm with a 2-D probe layout. Participants completed a self-touch task with touch conditions (self, other, active, object) and rest periods. Each marker lasted 5 s. Participants came in two batches (AEX, n=31; TWT, n=30). Recordings were converted to BIDS-NIRS with the signals unchanged.",
   "keywords": [
     {
       "term": "fNIRS"
@@ -47,6 +22,9 @@
       "term": "touch perception"
     },
     {
+      "term": "somatosensory"
+    },
+    {
       "term": "Touch Perception",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
@@ -55,10 +33,43 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "sensory attenuation"
     }
   ],
-  "source_hash": "bdc651f1b7fa236a8c21b5c20c673d8e73964fbfe68bc8b4715400ef48b81dfe"
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000712",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000712",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1093/oxfordhb/9780198827474.013.41",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "1.64 GB (134 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tsv",
+    ".txt"
+  ],
+  "source_hash": "4bae2dca40ec33d2e03a9d2e0499d0d9f32d173d7519faa028762b0fed878b40"
 }
