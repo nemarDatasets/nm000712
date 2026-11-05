@@ -1,0 +1,12 @@
+{
+  "id": "osf_rmafj",
+  "cid": "osf:rmafj",
+  "format": "snirf",
+  "n_selected": 61,
+  "n_ok": 61,
+  "n_fail": 0,
+  "subjects": 61,
+  "hours": 37.54,
+  "rt_all": true,
+  "converter_commit": "f39c2bb7ec"
+}

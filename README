@@ -1,0 +1,57 @@
+# Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+When we touch ourselves, the intuitive expectation based on our daily experiences would be that we perceive a combination of the sensations from both the actively touching body part, and the passive, i.e. touched body part. Yet, previous studies show that self-touch feels less intense than touch by [...]
+
+## Source
+
+- Repository: osf (osf:rmafj)
+- URL: https://osf.io/rmafj
+- Creators (repository metadata): Adam Enmalm; Trinh Nguyen; Rebecca Boehme
+- Publication year: 2023
+- Licence stated by the source: CC-BY-SA-4.0 (https://creativecommons.org/licenses/by-sa/4.0/legalcode)
+- Candidate paper (census link probable, not confirmed): doi:10.1093/oxfordhb/9780198827474.013.41 (Functional near infrared spectroscopy (fNIRS))
+
+## Contents of this copy
+
+- Recordings converted: 61 of 61 selected (snirf files in the release); subjects: 61; total duration: 37.54 h.
+- fNIRS recording files found by the census, by format: {'snirf': 61}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 11, 'mp4': 1}. They stay available from the source repository.
+- Also in the release and not converted: 'Data for analyses/' tables used for the mixed models (HbO/HbR per contrast, behaviour and pleasantness ratings) and questionnaires.csv (per-participant AQ, MAIA and PDI scores), and the stimulus video 'Aquarium Video/Sequenza 01.mp4'.
+- Tasks (BIDS task labels): selftouch.
+- Wavelengths (census, nm): 760; 841.
+- Signal type (census): raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 2928}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 61 converted subjects. Columns group come from the source participants.tsv or the recording file headers (61 subjects).
+- Participants come in two batches, AEX (31) and TWT (30), given in the group column; the release does not state whether any person took part in both, and its tables treat each code as a separate participant.
+- Questionnaire scores (AQ, MAIA, PDI) are in the release's questionnaires.csv and are not copied into participants.tsv.
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 61 of 61 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
+- Census position class: (c) 2D layout only.
+
+## Events
+
+- 8459 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Every marker in the source files has duration 5 s. Touch_object occurs only in the AEX batch; Touch_twt, Instructions_twt and Video_start only in the TWT batch.
+- Condition labels found by the census: Instructions_active; rest; Instructions_other; Instructions_self; Run_over; Task_commencing; Touch_active; Touch_other; Touch_self; Instructions_object; Touch_object; Touch_twt.
+
+## Known gaps
+
+- no associated paper identified.
+
