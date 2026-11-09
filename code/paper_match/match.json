@@ -1,0 +1,66 @@
+{
+ "nm": "nm000712",
+ "written_utc": "2026-11-08T16:58:12Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000712",
+  "branch": "main",
+  "sha": "596407b13d6e7dd2f69c337ebb35ca2bbaf778af",
+  "commit_date": "2026-11-05T17:01:00+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:38:39Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": null,
+  "title": null,
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.osf.io/v2/nodes/rmafj/",
+  "indexed_text": "text/nm000712__9.txt",
+  "kind": "repository-record",
+  "first_author": null,
+  "year": null,
+  "licence_of_this_copy": "repository metadata",
+  "plain_text": "text/nm000712.txt",
+  "meta": "text/nm000712.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "only an empty OSF node record (osf.io/rmafj)",
+    "deposit": "ReferencesAndLinks https://osf.io/rmafj and doi 10.1093/oxfordhb/9780198827474.013.41"
+   },
+   {
+    "what": "authors",
+    "paper": "none in the record",
+    "deposit": "Authors: Adam Enmalm; Trinh Nguyen; Rebecca Boehme"
+   }
+  ],
+  "note": "the deposit's second reference (doi 10.1093/oxfordhb/9780198827474.013.41) is an Oxford Handbook chapter, probably not a paper describing these recordings; no text fetched"
+ },
+ "fields": [],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "fNIRS of touching and being touched during self-touch",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "repository metadata",
+  "quotes": "short (copy licence does not allow redistribution)",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

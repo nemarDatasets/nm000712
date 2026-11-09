@@ -62,3 +62,13 @@ When we touch ourselves, the intuitive expectation based on our daily experience
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout VARIES, 0 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.1093/oxfordhb/9780198827474.013.41
+
+## Paper and verification
+
+- Repository record: https://api.osf.io/v2/nodes/rmafj/
+- Association with this dataset: no-paper (data statement: only an empty OSF node record (osf.io/rmafj) / deposit ReferencesAndLinks https://osf.io/rmafj and doi 10.1093/oxfordhb/9780198827474.013.41; authors: none in the record / deposit Authors: Adam Enmalm; Trinh Nguyen; Rebecca Boehme).
+- Checked against this deposit at commit 596407b13d6e (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- No copy of the repository record in this deposit: the licence of the available copy (repository metadata) does not allow redistribution; citation and short quotes only.
+- Agrees (0): none of the checked facts.
+- Filled in from the repository record (0): no BIDS metadata field.
+- Disagrees (0): nothing.
