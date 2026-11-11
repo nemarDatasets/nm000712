@@ -1,3 +1,8 @@
+1.0.4
+  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
+  - participants.tsv: column(s) aq_score, maia_noticing, maia_not_distracting, maia_not_worrying, maia_attention_regulation, maia_emotional_awareness, maia_self_regulation, maia_body_listening, maia_trusting, maia_total, pdi_yes_count, pdi_distress, pdi_preoccupation, pdi_conviction, pdi_total added from per-participant source tables; descriptions in participants.json.
+  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+
 1.0.3
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 596407b13d6e; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - No copy of the repository record added: the licence of the available copy (repository metadata) does not allow redistribution; citation and short quotes only.
