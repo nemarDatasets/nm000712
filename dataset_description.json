@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS of touching and being touched during self-touch",
+  "Name": "fNIRS of touching oneself, being touched by another and touching an object during self-touch tasks (Enmalm et al. 2023)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-SA-4.0",
@@ -16,7 +16,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "f39c2bb7ec",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000712/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],

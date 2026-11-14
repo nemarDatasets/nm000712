@@ -1,3 +1,7 @@
+1.0.6
+  - Name changed to "fNIRS of touching oneself, being touched by another and touching an object during self-touch tasks (Enmalm et al. 2023)" (was "fNIRS of touching and being touched during self-touch"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+
 1.0.5
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
