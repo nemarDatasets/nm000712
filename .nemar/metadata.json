@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of touching oneself, being touched by another and touching an object during self-touch tasks (Enmalm et al. 2023)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 61 participants performing self-touch tasks. The tasks compared touching oneself, being touched by another person, and touching an object. The study asks how perceived touch intensity differs between self-generated and externally generated touch. Data are raw continuous-wave intensity recordings at 760 and 841 nm, in two participant batches (AEX and TWT), converted to BIDS-NIRS from the public OSF release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 841 nm and stored as SNIRF files with a 2-D probe layout. Participants performed a self-touch task with conditions for active touch, being touched by another, and touching an object. Each event marker lasts 5 s. The OSF release also includes questionnaires (AQ, MAIA, PDI) and a stimulus video.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 participants performing self-touch tasks. Conditions include touching oneself, being touched by another person, and touching an object. The study addresses why self-touch feels less intense than touch from another. Data are raw continuous-wave recordings at 760 and 841 nm, converted to BIDS-NIRS (SNIRF) from the public OSF release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (760 and 841 nm) during a self-touch task. Each marker lasted 5 s. Participants came in two batches (AEX, n=31; TWT, n=30). The conditions were touch_self, touch_other, touch_active and touch_object, with rest periods between them. The source files store a flat 2-D probe layout.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,7 +22,7 @@
       "term": "touch perception"
     },
     {
-      "term": "somatosensory"
+      "term": "somatosensory processing"
     },
     {
       "term": "Touch Perception",
@@ -71,5 +71,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "7b3cbb1b0109559c47a21abf6719cc6f6994b9063a0b408b123ab2f2ddabd96c"
+  "source_hash": "835059ca79897451de2e324707cdeb0ab5eb0fcfeef368e69ea56ec87b5a68ea"
 }
