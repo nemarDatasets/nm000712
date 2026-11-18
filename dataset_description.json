@@ -25,5 +25,6 @@
       "URL": "https://osf.io/rmafj"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "Version": "1.0.9"
 }
