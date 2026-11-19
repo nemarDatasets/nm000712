@@ -2,14 +2,35 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of touching oneself, being touched by another and touching an object during self-touch tasks (Enmalm et al. 2023)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 participants performing self-touch tasks. The tasks compare touching oneself, being touched by another person, and touching an object. It addresses why self-touch is perceived as less intense than touch by others. Data are raw continuous-wave intensity recordings at 760 and 841 nm in SNIRF format, converted to BIDS-NIRS.",
-  "methods_description": "Raw continuous-wave fNIRS was recorded at 760 and 841 nm with a 2-D probe layout. Participants came in two batches (AEX, n=31; TWT, n=30). Each marker (touch, instruction, rest) lasted 5 s. Recordings were stored as SNIRF and converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 participants performing self-touch tasks. Conditions include touching oneself, being touched by another person, and touching an object. It addresses why self-touch is perceived as less intense than touch by others. Data are provided as raw continuous-wave SNIRF recordings in BIDS-NIRS format.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 841 nm during a self-touch task. Each touch event lasted 5 s, with conditions for self, other, active and object touch. Participants came in two batches (AEX, n=31; TWT, n=30). Questionnaire measures (AQ, MAIA, PDI) were also collected.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Adam Enmalm": {},
-    "Trinh Nguyen": {},
-    "Rebecca Boehme": {}
+    "Adam Enmalm": {
+      "orcid": "0009-0005-6456-6294",
+      "affiliations": [
+        {
+          "name": "Center for Social and affective Neuroscience, Link&#x00F6;ping University Hospital, Link&#x00F6;ping, Sweden"
+        }
+      ]
+    },
+    "Trinh Nguyen": {
+      "orcid": "0000-0003-0420-2147",
+      "affiliations": [
+        {
+          "name": "Neuroscience of Perception and Action Lab., Italian institute of Technology, Rome, Italy"
+        }
+      ]
+    },
+    "Rebecca Boehme": {
+      "orcid": "0000-0003-2803-3069",
+      "affiliations": [
+        {
+          "name": "Center for Social and affective Neuroscience, Link&#x00F6;ping University Hospital, Link&#x00F6;ping, Sweden"
+        }
+      ]
+    }
   },
   "keywords": [
     {
@@ -19,7 +40,7 @@
       "term": "self-touch"
     },
     {
-      "term": "touch perception"
+      "term": "social touch"
     },
     {
       "term": "Touch Perception",
@@ -27,12 +48,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
     },
     {
-      "term": "somatosensory processing"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "somatosensory processing"
     }
   ],
   "related_identifiers": [
@@ -50,6 +71,11 @@
       "identifier": "10.1093/oxfordhb/9780198827474.013.41",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.1109/taffc.2025.3642367",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -71,5 +97,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "e4b86ad170bff0a7b583819e9e452f7b657d7eb04dc28e418643104e2c902818"
+  "source_hash": "6f87b4c9d9ce3577b205935e0fa6991d97280b13fe97d0c68fec7da1ae16ebf4"
 }
