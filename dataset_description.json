@@ -10,7 +10,8 @@
   ],
   "ReferencesAndLinks": [
     "https://osf.io/rmafj",
-    "https://doi.org/10.1093/oxfordhb/9780198827474.013.41"
+    "https://doi.org/10.1093/oxfordhb/9780198827474.013.41",
+    "https://doi.org/10.1109/taffc.2025.3642367"
   ],
   "GeneratedBy": [
     {
@@ -26,5 +27,5 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.12"
+  "Version": "1.0.13"
 }

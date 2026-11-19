@@ -1,3 +1,7 @@
+1.0.13
+  - dataset_description.json: ReferencesAndLinks gains the dataset's own paper (https://doi.org/10.1109/taffc.2025.3642367).
+  - Addition to the 1.0.11 correction: the generator script code/conversion/scripts/fnirs_bids/dataset_text.py also keeps its original wording as tooling provenance.
+
 1.0.12
   - code/paper_match/match.json: the dataset's own paper recorded (doi:10.1109/taffc.2025.3642367), association confirmed.
   - Correction to 1.0.11: only the notes in code/review/ were changed; the generator scripts under code/pipeline keep their original wording as tooling provenance.
