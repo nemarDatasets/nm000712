@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of touching oneself, being touched by another and touching an object during self-touch tasks (Enmalm et al. 2023)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 participants performing self-touch tasks. Conditions include touching oneself, being touched by another person, and touching an object. The study addresses why self-touch feels less intense than touch from another. Data are raw continuous-wave recordings at 760 and 841 nm, converted to BIDS-NIRS (SNIRF) from the public OSF release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (760 and 841 nm) during a self-touch task. Each marker lasted 5 s. Participants came in two batches (AEX, n=31; TWT, n=30). The conditions were touch_self, touch_other, touch_active and touch_object, with rest periods between them. The source files store a flat 2-D probe layout.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 61 participants performing self-touch tasks. Conditions include touching oneself, being touched by another person, and touching an object. The study addresses why self-touch feels less intense than touch from others. Data are raw continuous-wave recordings at 760 and 841 nm, converted to BIDS-NIRS (SNIRF) from the original OSF release.",
+  "methods_description": "Continuous-wave fNIRS recorded at 760 and 841 nm during a self-touch task with instructed active, passive, other-touch and object-touch conditions. Each marker lasts 5 s. Participants were recruited in two batches (AEX, n=31; TWT, n=30). Optode layouts are flat 2-D only.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,14 +25,14 @@
       "term": "somatosensory processing"
     },
     {
-      "term": "Touch Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Touch",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014110"
     }
   ],
   "related_identifiers": [
@@ -71,5 +71,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "835059ca79897451de2e324707cdeb0ab5eb0fcfeef368e69ea56ec87b5a68ea"
+  "source_hash": "d14dbf0e934918a87ce32493ce2772ef457a31564391e4c726b6e46321e9665f"
 }
