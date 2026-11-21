@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS of touching oneself, being touched by another and touching an object during self-touch tasks (Enmalm et al. 2023)",
+  "Name": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-SA-4.0",
@@ -27,5 +27,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.13"
+  "Version": "1.0.13",
+  "EthicsApprovals": [
+    "Swedish Ethical Review Authority (Approval number 2022-04267-01)"
+  ]
 }
