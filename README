@@ -1,4 +1,4 @@
-# fNIRS of touching oneself, being touched by another and touching an object during self-touch tasks (Enmalm et al. 2023)
+# Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
@@ -13,29 +13,36 @@ When we touch ourselves, the intuitive expectation based on our daily experience
 - Creators (repository metadata): Adam Enmalm; Trinh Nguyen; Rebecca Boehme
 - Publication year: 2023
 - Licence stated by the source: CC-BY-SA-4.0 (https://creativecommons.org/licenses/by-sa/4.0/legalcode)
-- Candidate paper (census link probable, not confirmed): doi:10.1093/oxfordhb/9780198827474.013.41 (Functional near infrared spectroscopy (fNIRS))
+- Associated paper: doi:10.1109/taffc.2025.3642367 (Enmalm, Nguyen and Boehme, "Self-Touch is Different From Giving and Receiving Touch Simultaneously – Insights From Neural, Behavioral, and Physiological Measures", IEEE Transactions on Affective Computing)
 
 ## Contents of this copy
 
 - Recordings converted: 61 of 61 selected (snirf files in the release); subjects: 61; total duration: 37.54 h.
 - fNIRS recording files found by the census, by format: {'snirf': 61}. Only the snirf files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'csv': 11, 'mp4': 1}. They stay available from the source repository.
-- Also in the release and not converted: 'Data for analyses/' tables used for the mixed models (HbO/HbR per contrast, behaviour and pleasantness ratings) and questionnaires.csv (per-participant AQ, MAIA and PDI scores), and the stimulus video 'Aquarium Video/Sequenza 01.mp4'.
+- Also in the release and not converted: 'Data for analyses/' tables used for the mixed models (HbO/HbR per contrast, behaviour and pleasantness ratings) and questionnaires.csv (per-participant AQ, MAIA and PDI scores; the scores are also copied into participants.tsv), and the stimulus video 'Aquarium Video/Sequenza 01.mp4'.
 - Tasks (BIDS task labels): selftouch.
 - Wavelengths (census, nm): 760; 841.
 - Signal type (census): raw CW intensity (SNIRF dataType 1).
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 2928}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
 
+## Files in this dataset (counted from the files)
+
+- 61 subjects (sub-AEX01 to sub-AEX31 and sub-TWT01 to sub-TWT30), no sessions, one recording of task selftouch each: 61 SNIRF files (nirs/*_nirs.snirf), each with _nirs.json, _channels.tsv, _events.tsv, _optodes.tsv and _coordsystem.json.
+- Every recording has 48 channels (NIRSCWAMPLITUDE), 10 sources and 8 detectors, and is sampled at 10 Hz; recordings last 29.4 to 50.2 minutes, 37.54 h in total.
+- 8459 events over the 61 events.tsv files.
+- participants.tsv: participant_id and 16 further columns (see Participants).
+- sourcedata/: the release files as downloaded (osf_rmafj/), sourcedata/README, the source licence and the subject map; code/: conversion code and checks.
+
 ## Participants
 
-- participants.tsv lists the 61 converted subjects. Columns group come from the source participants.tsv or the recording file headers (61 subjects).
+- participants.tsv lists the 61 converted subjects with 16 columns besides participant_id: group (AEX or TWT), aq_score, the eight MAIA subscale scores (maia_noticing to maia_trusting) and maia_total, and the PDI scores pdi_yes_count, pdi_distress, pdi_preoccupation, pdi_conviction and pdi_total. The scores are copied per participant from the release table questionnaires.csv (see participants.json).
 - Participants come in two batches, AEX (31) and TWT (30), given in the group column; the release does not state whether any person took part in both, and its tables treat each code as a separate participant.
-- Questionnaire scores (AQ, MAIA, PDI) are in the release's questionnaires.csv and are not copied into participants.tsv.
 
 ## Conversion
 
 - SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. sourcedata/subject_map.tsv gives the source code of each BIDS label.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 61 of 61 converted files open with mne.io.read_raw_snirf (MNE-Python).
 
@@ -50,9 +57,9 @@ When we touch ourselves, the intuitive expectation based on our daily experience
 - Every marker in the source files has duration 5 s. Touch_object occurs only in the AEX batch; Touch_twt, Instructions_twt and Video_start only in the TWT batch.
 - Condition labels found by the census: Instructions_active; rest; Instructions_other; Instructions_self; Run_over; Task_commencing; Touch_active; Touch_other; Touch_self; Instructions_object; Touch_object; Touch_twt.
 
-## Known gaps
+## Associated paper
 
-- no associated paper identified.
+- Enmalm A., Nguyen T., Boehme R. (2026). Self-Touch is Different From Giving and Receiving Touch Simultaneously – Insights From Neural, Behavioral, and Physiological Measures. IEEE Transactions on Affective Computing. https://doi.org/10.1109/taffc.2025.3642367. The association (61 participants: 31 in experiment 1, 30 in experiment 2) is recorded in code/paper_match/match.json.
 
 ## Source data, code and quality checks (version 1.0.2)
 
@@ -60,12 +67,12 @@ When we touch ourselves, the intuitive expectation based on our daily experience
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout VARIES, 0 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.1093/oxfordhb/9780198827474.013.41
+- Paper (not included as PDF: licence/availability): https://doi.org/10.1109/taffc.2025.3642367
 
 ## Paper and verification
 
 - Repository record: https://api.osf.io/v2/nodes/rmafj/
-- Association with this dataset: no-paper (data statement: only an empty OSF node record (osf.io/rmafj) / deposit ReferencesAndLinks https://osf.io/rmafj and doi 10.1093/oxfordhb/9780198827474.013.41; authors: none in the record / deposit Authors: Adam Enmalm; Trinh Nguyen; Rebecca Boehme).
+- The checks below were made against the OSF record alone, before the dataset's paper (doi:10.1109/taffc.2025.3642367) was identified; the paper association is recorded in code/paper_match/match.json (confirmed).
 - Checked against this deposit at commit 596407b13d6e (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - No copy of the repository record in this deposit: the licence of the available copy (repository metadata) does not allow redistribution; citation and short quotes only.
 - Agrees (0): none of the checked facts.
