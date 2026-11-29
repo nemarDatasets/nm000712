@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 61 participants in two experimental batches, investigating how self-touch differs from simultaneously giving and receiving touch. Self-touch is typically perceived as less intense than touch by another person, and this dataset examines the neural correlates of the touching and touched roles. Data are raw continuous-wave intensity recordings (760 and 841 nm) in SNIRF format, converted to BIDS-NIRS, with questionnaire scores (AQ, MAIA, PDI) in participants.tsv.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with 10 sources, 8 detectors and 48 channels at wavelengths of 760 and 841 nm. Participants performed a self-touch task with touch conditions (active, other, self, object) marked as 5 s events. Recordings lasted 29 to 50 minutes. Two participant batches (AEX, n=31; TWT, n=30) were recorded.",
+  "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 61 participants in two batches (31 and 30) performing a self-touch task. The dataset investigates how the touching and touched body parts contribute to the neural, behavioural and physiological response during self-touch compared with giving and receiving touch. Data are continuous-wave fNIRS (760 and 841 nm) in SNIRF format, converted to BIDS-NIRS, with questionnaire scores (AQ, MAIA, PDI) per participant.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with 10 sources and 8 detectors (48 channels, 760 and 841 nm) during a self-touch task. Events include touch conditions (self, active, other, object) with 5 s markers. Recordings last 29 to 50 minutes. Participants completed AQ, MAIA and PDI questionnaires.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,7 +53,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "somatosensory"
+      "term": "somatosensory processing"
     }
   ],
   "related_identifiers": [
@@ -85,7 +85,6 @@
     ".csv",
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -93,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "27e56a1f55abb99e563341fe0a328b59310f05822f98ce965473dfd98ba669a9"
+  "source_hash": "550d7dbb16e55134f3ca71fc797e417875575f32e84366a9b883cd80a4638914"
 }
