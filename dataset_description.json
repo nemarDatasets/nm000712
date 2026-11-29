@@ -1,5 +1,5 @@
 {
-  "Name": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
+  "Name": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-SA-4.0",
@@ -26,7 +26,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.14",
+  "Version": "1.0.15",
   "EthicsApprovals": [
     "Swedish Ethical Review Authority (Approval number 2022-04267-01)"
   ]
