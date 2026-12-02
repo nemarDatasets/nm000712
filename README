@@ -6,6 +6,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 When we touch ourselves, the intuitive expectation based on our daily experiences would be that we perceive a combination of the sensations from both the actively touching body part, and the passive, i.e. touched body part. Yet, previous studies show that self-touch feels less intense than touch by [...]
 
+
+## Citation and contact
+
+Adam Enmalm, Trinh Nguyen, Rebecca Boehme. "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)". https://osf.io/rmafj. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: osf (osf:rmafj)
@@ -14,6 +19,17 @@ When we touch ourselves, the intuitive expectation based on our daily experience
 - Publication year: 2023
 - Licence stated by the source: CC-BY-SA-4.0 (https://creativecommons.org/licenses/by-sa/4.0/legalcode)
 - Associated paper: doi:10.1109/taffc.2025.3642367 (Enmalm, Nguyen and Boehme, "Self-Touch is Different From Giving and Receiving Touch Simultaneously – Insights From Neural, Behavioral, and Physiological Measures", IEEE Transactions on Affective Computing)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-SA-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Swedish Ethical Review Authority (Approval number 2022-04267-01).
+
+
+## At a glance
+
+- 61 participant(s); 122 SNIRF recording(s); task(s): selftouch; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

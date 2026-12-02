@@ -1,5 +1,5 @@
 {
-  "Name": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy",
+  "Name": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-SA-4.0",
@@ -25,8 +25,8 @@
       "URL": "https://osf.io/rmafj"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.15",
+  "HowToAcknowledge": "Please cite Adam Enmalm, Trinh Nguyen, Rebecca Boehme. \"Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)\". https://osf.io/rmafj, and this NEMAR deposit.",
+  "Version": "1.0.16",
   "EthicsApprovals": [
     "Swedish Ethical Review Authority (Approval number 2022-04267-01)"
   ]
