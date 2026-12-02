@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 61 participants in two experimental batches, examining how self-touch differs from simultaneously giving and receiving touch. Participants performed a self-touch task with conditions including touching self, touching another person, being touched, and touching an object. Data are provided as raw continuous-wave SNIRF recordings in BIDS-NIRS format, with questionnaire scores (AQ, MAIA, PDI) in the participant table.",
-  "methods_description": "Continuous-wave fNIRS recorded at 10 Hz with 10 sources and 8 detectors (48 channels) at wavelengths of 760 and 841 nm. Recordings lasted about 29-50 minutes per participant, with 5-second event markers for instructions, touch conditions, and rest. Optode layouts are 2-D only.",
+  "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 61 participants performing a self-touch task, collected to examine how touching and touched sensations interact when people touch themselves. Data come from two experimental batches (31 and 30 participants) and include continuous-wave recordings at 760 and 841 nm, event markers for touch conditions, and questionnaire scores (AQ, MAIA, PDI). This is a BIDS-NIRS (SNIRF) conversion of a public OSF release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with 10 sources, 8 detectors and 48 channels at wavelengths of 760 and 841 nm. Participants completed a self-touch task with conditions such as touch self, touch other, touch active and touch object, each marked with 5 s events. Questionnaires (AQ, MAIA, PDI) were also collected.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,10 +40,12 @@
       "term": "self-touch"
     },
     {
-      "term": "social touch"
+      "term": "touch perception"
     },
     {
-      "term": "touch perception"
+      "term": "Touch",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014110"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -51,9 +53,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Touch Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
+      "term": "somatosensory processing"
     }
   ],
   "related_identifiers": [
@@ -92,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "550d7dbb16e55134f3ca71fc797e417875575f32e84366a9b883cd80a4638914"
+  "source_hash": "9fc763f90f33ec84a4b13f2d09e6e4f0f0be3b1c34a3f58cbd9999c6b9306e63"
 }
