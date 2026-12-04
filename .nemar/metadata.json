@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 61 participants performing a self-touch task, collected to examine how touching and touched sensations interact when people touch themselves. Data come from two experimental batches (31 and 30 participants) and include continuous-wave recordings at 760 and 841 nm, event markers for touch conditions, and questionnaire scores (AQ, MAIA, PDI). This is a BIDS-NIRS (SNIRF) conversion of a public OSF release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with 10 sources, 8 detectors and 48 channels at wavelengths of 760 and 841 nm. Participants completed a self-touch task with conditions such as touch self, touch other, touch active and touch object, each marked with 5 s events. Questionnaires (AQ, MAIA, PDI) were also collected.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 participants in two experimental batches, collected to investigate how the brain processes self-touch compared with giving and receiving touch simultaneously. Recordings use continuous-wave fNIRS at 760 and 841 nm and cover touching, touched, and self-touch conditions. The data are provided in BIDS-NIRS format as SNIRF files with events and participant questionnaire scores (AQ, MAIA, PDI).",
+  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with 10 sources, 8 detectors and 48 channels (760 and 841 nm), during a self-touch task with active, passive (other), self, and object touch conditions. Each marker lasted 5 s. Participants completed AQ, MAIA and PDI questionnaires.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,17 +43,17 @@
       "term": "touch perception"
     },
     {
-      "term": "Touch",
+      "term": "somatosensory"
+    },
+    {
+      "term": "Touch Perception",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014110"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "somatosensory processing"
     }
   ],
   "related_identifiers": [
@@ -79,10 +79,9 @@
     "nirs"
   ],
   "sizes": [
-    "3.28 GB (256 files)"
+    "4.09 GB (317 files)"
   ],
   "formats": [
-    ".csv",
     ".json",
     ".md",
     ".py",
@@ -92,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9fc763f90f33ec84a4b13f2d09e6e4f0f0be3b1c34a3f58cbd9999c6b9306e63"
+  "source_hash": "1303dd1a1351c4ce0aaa008b17fcc4992f7f6c44f18bbbcd6b7a95c2ba50f68a"
 }
