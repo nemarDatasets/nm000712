@@ -79,7 +79,7 @@ Adam Enmalm, Trinh Nguyen, Rebecca Boehme. "Understanding touching-touched inter
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/osf_rmafj/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/osf_rmafj/: provenance and exclusion records (`MANIFEST.tsv`, `EXCLUDED.tsv`); native SNIRFs and the private subject map are omitted from this public deposit (`https://osf.io/rmafj`), and all 61 converted BIDS SNIRF files are repacked with `MeasurementDate='unknown'`, `MeasurementTime='unknown'`, and BIDS `sub-*` `SubjectID`.
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout VARIES, 0 outlier recordings.

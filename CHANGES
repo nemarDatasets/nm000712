@@ -1,3 +1,6 @@
+1.0.18 2026-12-04
+  - Repack all 61 BIDS SNIRFs with MeasurementDate/Time='unknown' and BIDS sub-* SubjectID, and omit native SNIRFs and subject_map.tsv from sourcedata/.
+
 1.0.17 2026-12-02
   - repaired false no-licence boilerplate in README for open SPDX licence.
   - updated sourcedata/README heading to reflect privacy-screened subset and edits.
