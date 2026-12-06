@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 participants in two experimental batches, collected to investigate how the brain processes self-touch compared with giving and receiving touch simultaneously. Recordings use continuous-wave fNIRS at 760 and 841 nm and cover touching, touched, and self-touch conditions. The data are provided in BIDS-NIRS format as SNIRF files with events and participant questionnaire scores (AQ, MAIA, PDI).",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 participants performing a self-touch task, converted to BIDS-NIRS with SNIRF files. It was collected to examine how self-touch, in which a person is touching and being touched at the same time, differs neurally from giving and receiving touch separately. The data accompany a study that combines neural, behavioral, and physiological measures.",
   "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with 10 sources, 8 detectors and 48 channels (760 and 841 nm), during a self-touch task with active, passive (other), self, and object touch conditions. Each marker lasted 5 s. Participants completed AQ, MAIA and PDI questionnaires.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
@@ -40,19 +40,18 @@
       "term": "self-touch"
     },
     {
-      "term": "touch perception"
+      "term": "touch"
     },
     {
-      "term": "somatosensory"
+      "term": "social touch"
     },
     {
-      "term": "Touch Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
+      "term": "affective neuroscience"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
@@ -83,7 +82,6 @@
   ],
   "formats": [
     ".json",
-    ".md",
     ".py",
     ".sh",
     ".snirf",
@@ -91,5 +89,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1303dd1a1351c4ce0aaa008b17fcc4992f7f6c44f18bbbcd6b7a95c2ba50f68a"
+  "source_hash": "57d7199170a4287644c43927865b86d2e9414ecb99fb24e482f416e23e964766"
 }
