@@ -1,8 +1,0 @@
-# sourcedata of this NEMAR deposit
-
-## osf_rmafj/: provenance and exclusion record (native SNIRFs and subject map omitted)
-
-- Source: osf osf:rmafj, URL https://osf.io/rmafj
-- Licence: CC-BY-SA-4.0; see LICENCE-source.txt.
-- Native SNIRF files and `subject_map.tsv`: omitted from this public deposit (`osf_rmafj/EXCLUDED.tsv`) to prevent linkage to original acquisition dates; all 61 converted BIDS SNIRF files are cleanly repacked with `MeasurementDate='unknown'`, `MeasurementTime='unknown'`, and BIDS `sub-*` `SubjectID`.
-- The BIDS validator does not read `sourcedata/`.

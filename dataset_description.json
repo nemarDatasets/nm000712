@@ -9,7 +9,7 @@
     "Rebecca Boehme"
   ],
   "ReferencesAndLinks": [
-    "https://osf.io/rmafj",
+    "https://osf.io/rmafj/",
     "https://doi.org/10.1109/taffc.2025.3642367"
   ],
   "GeneratedBy": [
@@ -22,11 +22,11 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://osf.io/rmafj"
+      "URL": "https://osf.io/rmafj/"
     }
   ],
-  "HowToAcknowledge": "Please cite Adam Enmalm, Trinh Nguyen, Rebecca Boehme. \"Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)\". https://osf.io/rmafj, and this NEMAR deposit.",
-  "Version": "1.0.18",
+  "HowToAcknowledge": "Please cite \"Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)\" (https://osf.io/rmafj/) and the associated study (https://doi.org/10.1109/taffc.2025.3642367).",
+  "Version": "1.0.19",
   "EthicsApprovals": [
     "Swedish Ethical Review Authority (Approval number 2022-04267-01)"
   ]

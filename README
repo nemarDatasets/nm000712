@@ -1,96 +1,17 @@
 # Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+## Overview
 
-## Original description (repository metadata, shortened)
+BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of the `61`-participant self-touch fNIRS dataset (`https://osf.io/rmafj/`, `CC-BY-SA-4.0`), accompanying *IEEE Transactions on Affective Computing* (`https://doi.org/10.1109/taffc.2025.3642367`).
 
-When we touch ourselves, the intuitive expectation based on our daily experiences would be that we perceive a combination of the sensations from both the actively touching body part, and the passive, i.e. touched body part. Yet, previous studies show that self-touch feels less intense than touch by [...]
+- **Date treatment and omitted files:** All `61` committed BIDS SNIRF recordings (`sub-*/nirs/*_task-selftouch_nirs.snirf`) store `MeasurementDate = unknown` and `MeasurementTime = unknown`, while duplicate upstream SNIRF copies and auxiliary `sourcedata/` tables are omitted from the BIDS repository.
 
+## Citation
 
-## Citation and contact
+- **Upstream source (`SourceDatasets`):** https://osf.io/rmafj/
+- **Associated publication:** `https://doi.org/10.1109/taffc.2025.3642367`
 
-Adam Enmalm, Trinh Nguyen, Rebecca Boehme. "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)". https://osf.io/rmafj. This deposit is a signal-identical BIDS conversion of that release.
+## Licence and ethics status (2026-12-06)
 
-## Source
-
-- Repository: osf (osf:rmafj)
-- URL: https://osf.io/rmafj
-- Creators (repository metadata): Adam Enmalm; Trinh Nguyen; Rebecca Boehme
-- Publication year: 2023
-- Licence stated by the source: CC-BY-SA-4.0 (https://creativecommons.org/licenses/by-sa/4.0/legalcode)
-- Associated paper: doi:10.1109/taffc.2025.3642367 (Enmalm, Nguyen and Boehme, "Self-Touch is Different From Giving and Receiving Touch Simultaneously – Insights From Neural, Behavioral, and Physiological Measures", IEEE Transactions on Affective Computing)
-
-
-## Licence and ethics status (2026-12-02)
-
-- Licence recorded for this deposit: CC-BY-SA-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Swedish Ethical Review Authority (Approval number 2022-04267-01).
-
-
-## At a glance
-
-- 61 participant(s); 122 SNIRF recording(s); task(s): selftouch; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 61 of 61 selected (snirf files in the release); subjects: 61; total duration: 37.54 h.
-- fNIRS recording files found by the census, by format: {'snirf': 61}. Only the snirf files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 11, 'mp4': 1}. They stay available from the source repository.
-- Also in the release and not converted: 'Data for analyses/' tables used for the mixed models (HbO/HbR per contrast, behaviour and pleasantness ratings) and questionnaires.csv (per-participant AQ, MAIA and PDI scores; the scores are also copied into participants.tsv), and the stimulus video 'Aquarium Video/Sequenza 01.mp4'.
-- Tasks (BIDS task labels): selftouch.
-- Wavelengths (census, nm): 760; 841.
-- Signal type (census): raw CW intensity (SNIRF dataType 1).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 2928}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Files in this dataset (counted from the files)
-
-- 61 subjects (sub-AEX01 to sub-AEX31 and sub-TWT01 to sub-TWT30), no sessions, one recording of task selftouch each: 61 SNIRF files (nirs/*_nirs.snirf), each with _nirs.json, _channels.tsv, _events.tsv, _optodes.tsv and _coordsystem.json.
-- Every recording has 48 channels (NIRSCWAMPLITUDE), 10 sources and 8 detectors, and is sampled at 10 Hz; recordings last 29.4 to 50.2 minutes, 37.54 h in total.
-- 8459 events over the 61 events.tsv files.
-- participants.tsv: participant_id and 16 further columns (see Participants).
-- sourcedata/: the release files as downloaded (osf_rmafj/), sourcedata/README, the source licence and the subject map; code/: conversion code and checks.
-
-## Participants
-
-- participants.tsv lists the 61 converted subjects with 16 columns besides participant_id: group (AEX or TWT), aq_score, the eight MAIA subscale scores (maia_noticing to maia_trusting) and maia_total, and the PDI scores pdi_yes_count, pdi_distress, pdi_preoccupation, pdi_conviction and pdi_total. The scores are copied per participant from the release table questionnaires.csv (see participants.json).
-- Participants come in two batches, AEX (31) and TWT (30), given in the group column; the release does not state whether any person took part in both, and its tables treat each code as a separate participant.
-
-## Conversion
-
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. sourcedata/subject_map.tsv gives the source code of each BIDS label.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 61 of 61 converted files open with mne.io.read_raw_snirf (MNE-Python).
-
-## Optode positions
-
-- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
-- Census position class: (c) 2D layout only.
-
-## Events
-
-- 8459 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Every marker in the source files has duration 5 s. Touch_object occurs only in the AEX batch; Touch_twt, Instructions_twt and Video_start only in the TWT batch.
-- Condition labels found by the census: Instructions_active; rest; Instructions_other; Instructions_self; Run_over; Task_commencing; Touch_active; Touch_other; Touch_self; Instructions_object; Touch_object; Touch_twt.
-
-## Associated paper
-
-- Enmalm A., Nguyen T., Boehme R. (2026). Self-Touch is Different From Giving and Receiving Touch Simultaneously – Insights From Neural, Behavioral, and Physiological Measures. IEEE Transactions on Affective Computing. https://doi.org/10.1109/taffc.2025.3642367. The association (61 participants: 31 in experiment 1, 30 in experiment 2) is recorded in code/paper_match/match.json.
-
-## Source data, code and quality checks (version 1.0.2)
-
-- sourcedata/osf_rmafj/: provenance and exclusion records (`MANIFEST.tsv`, `EXCLUDED.tsv`); native SNIRFs and the private subject map are omitted from this public deposit (`https://osf.io/rmafj`), and all 61 converted BIDS SNIRF files are repacked with `MeasurementDate='unknown'`, `MeasurementTime='unknown'`, and BIDS `sub-*` `SubjectID`.
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout VARIES, 0 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.1109/taffc.2025.3642367
-
-## Paper and verification
-
-- Repository record: https://api.osf.io/v2/nodes/rmafj/
-- The checks below were made against the OSF record alone, before the dataset's paper (doi:10.1109/taffc.2025.3642367) was identified; the paper association is recorded in code/paper_match/match.json (confirmed).
-- Checked against this deposit at commit 596407b13d6e (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- No copy of the repository record in this deposit: the licence of the available copy (repository metadata) does not allow redistribution; citation and short quotes only.
-- Agrees (0): none of the checked facts.
-- Filled in from the repository record (0): no BIDS metadata field.
-- Disagrees (0): nothing.
+- **Licence recorded for this deposit:** `CC-BY-SA-4.0` (Distributed under CC-BY-SA-4.0 matching OSF repository osf.io/rmafj. See `LICENSE`).
+- **Ethics approvals recorded in `dataset_description.json`:** `"Swedish Ethical Review Authority (Approval number 2022-04267-01)"` (`https://doi.org/10.1109/taffc.2025.3642367`).

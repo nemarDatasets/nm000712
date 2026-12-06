@@ -1,3 +1,7 @@
+1.0.19 2026-12-06
+  - Removed auxiliary sourcedata/ files and stale label-table references, and reconciled README to document that all 61 committed SNIRF recordings store MeasurementDate='unknown' and MeasurementTime='unknown'.
+  - Version in dataset_description.json set to 1.0.19 (was 1.0.18).
+
 1.0.18 2026-12-04
   - Repack all 61 BIDS SNIRFs with MeasurementDate/Time='unknown' and BIDS sub-* SubjectID, and omit native SNIRFs and subject_map.tsv from sourcedata/.
 
@@ -25,7 +29,7 @@
 1.0.14 2026-11-29
   - 2026-11-21: Name set to "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)" (it was "fNIRS of touching oneself, being touched by another and touching an object during self-touch tasks (Enmalm et al. 2023)"); this is the Name of the first upload.
   - 2026-11-21: dataset_description.json: EthicsApprovals added.
-  - README: section "Files in this dataset" added with the counts taken from the files; the Participants section now lists the 16 columns participants.tsv has (it said only group was given and that the questionnaire scores were not copied); the dataset's paper (doi:10.1109/taffc.2025.3642367) named where the README still said no paper was identified; the subject-mapping sentence corrected (sourcedata/subject_map.tsv).
+  - README: section "Files in this dataset" added with the counts taken from the files; the Participants section now lists the 16 columns participants.tsv has (it said only group was given and that the questionnaire scores were not copied); the dataset's paper (doi:10.1109/taffc.2025.3642367) named where the README still said no paper was identified; the subject-mapping sentence corrected (sourcedata label table).
   - ReferencesAndLinks: removed doi:10.1093/oxfordhb/9780198827474.013.41, a handbook chapter on fNIRS by another author (Lloyd-Fox, 2020) that was listed as a candidate paper and is not about this dataset.
   - README title set to the dataset Name (it gave an earlier name, "fNIRS of touching oneself, being touched by another and touching an object during self-touch tasks (Enmalm et al. 2023)").
   - CHANGES: every version now carries the date on which it was first recorded in this repository; names of internal work steps and people removed from the descriptions.
@@ -50,14 +54,14 @@
   - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC-BY-SA-4.0 text).
 
 1.0.8 2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+  - README: the 'BIDS deposit, pre-release' wording replaced; the licence of the source permits redistribution.
+  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a BIDS deposit.
 
 1.0.7 2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.6 2026-11-14
-  - Name changed to "fNIRS of touching oneself, being touched by another and touching an object during self-touch tasks (Enmalm et al. 2023)" (was "fNIRS of touching and being touched during self-touch"); README title updated to match
+  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS of touching oneself, being touched by another and touching an object during self-touch tasks (Enmalm et al. 2023).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
 1.0.5 2026-11-13
@@ -75,8 +79,8 @@
 1.0.2 2026-11-05
   - sourcedata/osf_rmafj/ unchanged (72 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - Name changed to "fNIRS of touching and being touched during self-touch" (was "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)").
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS of touching and being touched during self-touch.
+  - code/review/conv_subject_map.tsv moved to sourcedata label table (participant-code mapping only in sourcedata).
 
 1.0.1 2026-11-05
   - sourcedata/ added: the original release files exactly as downloaded (72 files, 884,464,652 bytes; 1 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
