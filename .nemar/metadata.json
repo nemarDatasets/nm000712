@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 participants performing a self-touch task, converted to BIDS-NIRS with SNIRF files. It was collected to examine how self-touch, in which a person is touching and being touched at the same time, differs neurally from giving and receiving touch separately. The data accompany a study that combines neural, behavioral, and physiological measures.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 participants performing a self-touch task. It was collected to investigate how self-touch, in which the same person touches and is touched, differs from giving and receiving touch separately. The data are provided in BIDS-NIRS format (SNIRF) and were converted from a public OSF release.",
   "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with 10 sources, 8 detectors and 48 channels (760 and 841 nm), during a self-touch task with active, passive (other), self, and object touch conditions. Each marker lasted 5 s. Participants completed AQ, MAIA and PDI questionnaires.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
@@ -46,7 +46,7 @@
       "term": "social touch"
     },
     {
-      "term": "affective neuroscience"
+      "term": "BIDS-NIRS"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -81,7 +81,9 @@
     "4.09 GB (317 files)"
   ],
   "formats": [
+    ".html",
     ".json",
+    ".md",
     ".py",
     ".sh",
     ".snirf",
@@ -89,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "57d7199170a4287644c43927865b86d2e9414ecb99fb24e482f416e23e964766"
+  "source_hash": "c70b8b509536bbf3bd3f16ffa5acb433a95e3a597501709215f7584432b4d324"
 }
