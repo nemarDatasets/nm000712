@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 61 participants performing a self-touch task. It was collected to investigate how self-touch, in which the same person touches and is touched, differs from giving and receiving touch separately. The data are provided in BIDS-NIRS format (SNIRF) and were converted from a public OSF release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with 10 sources, 8 detectors and 48 channels (760 and 841 nm), during a self-touch task with active, passive (other), self, and object touch conditions. Each marker lasted 5 s. Participants completed AQ, MAIA and PDI questionnaires.",
+  "description": "A BIDS-NIRS conversion of a functional near-infrared spectroscopy (fNIRS) dataset on self-touch, in which participants touch themselves and so are touching and touched at the same time. It contains 61 raw SNIRF recordings, each with 48 channels sampled at 10 Hz, from a self-touch task. The data accompany a study that compares self-touch with giving and receiving touch simultaneously, using neural, behavioral, and physiological measures.",
+  "methods_description": "fNIRS recordings were collected during a self-touch task from 61 participants, with 48 channels per recording at a 10 Hz sampling rate. The recordings are stored in SNIRF 1.1 format and were converted to BIDS-NIRS. Measurement dates are set to unknown.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,19 +40,20 @@
       "term": "self-touch"
     },
     {
-      "term": "touch"
-    },
-    {
       "term": "social touch"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "Touch Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "affective touch"
     }
   ],
   "related_identifiers": [
@@ -91,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c70b8b509536bbf3bd3f16ffa5acb433a95e3a597501709215f7584432b4d324"
+  "source_hash": "f620be20e841d2eecadd21b156a82a01ae3b031bff06f11826a7526f5b7a325e"
 }
