@@ -10,6 +10,10 @@ OSF lists 61 recordings, 31 from experiment 1 and 30 from experiment 2. This cop
 
 The current tree excludes duplicate native recordings, the video stimulus and the original analysis tables. The participant table retains group and questionnaire scores from the study. Both MeasurementDate and MeasurementTime are set to `unknown` in each included SNIRF. The BIDS conversion uses participant labels in the recording headers.
 
+## File organization and BIDS directory layout
+
+Each `sub-*/nirs/` directory contains one `*_task-selftouch_nirs.snirf` recording and its `*_nirs.json` acquisition sidecar. The corresponding `*_channels.tsv` and `*_events.tsv` tables describe the wavelength channels and event timing. The `*_optodes.tsv` and `*_coordsystem.json` files describe the optode layout. At the dataset root, `participants.json` defines the columns of `participants.tsv` and `task-selftouch_events.json` defines the event codes.
+
 ## Task and events
 
 `task-selftouch` covers the touch protocol in both experiments. The group labels AEX and TWT denote experiments 1 and 2 respectively. In both, participants stroked their own forearm (Touch_self), stroked the experimenter's forearm (Touch_active) or received touch (Touch_other). Experiment 1 added touching a pillow (Touch_object). Experiment 2 added giving and receiving touch simultaneously (Touch_twt).

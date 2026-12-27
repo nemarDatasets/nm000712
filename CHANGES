@@ -1,5 +1,5 @@
 1.0.22	2026-12-27
-  - Documented the 60 retained SNIRFs, date treatment, experiment coverage and channel quality flags.
+  - Documented the BIDS directory layout, 60 retained SNIRFs, date treatment, experiment coverage and channel quality flags.
   - Identified the 10 Hz derivative, Artinis hardware and study approval from the paper.
   - Pinned OSF file version 1 at https://osf.io/rmafj and clarified participant measures and conversion provenance.
   - Refreshed NeuralReport for the included recordings.
