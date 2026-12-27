@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
-  "description": "A BIDS-NIRS conversion of a functional near-infrared spectroscopy (fNIRS) dataset on self-touch, investigating touching-touched interactions. It includes 60 participants performing a self-touch task, recorded with 48 channels at 10 Hz in SNIRF format. Trial events, channel quality flags, and participant demographic and questionnaire measures are provided.",
-  "methods_description": "fNIRS signals were recorded continuously from 48 channels at 10 Hz while participants performed a self-touch task. Trial onsets and conditions are stored in events sidecar files, and channel quality (including flat or partially flat channels) is documented in channels.tsv.",
+  "description": "A BIDS-NIRS derivative containing 60 continuous fNIRS intensity recordings (10 Hz, SNIRF format) from 60 participants performing a touch protocol. Participants stroked their own forearm, stroked an experimenter's forearm, or received touch. One experiment added an object-touch condition and the other added simultaneous giving and receiving of touch. The data support investigation of neural responses to self-touch versus other-directed and received touch.",
+  "methods_description": "Signals were acquired at 50 Hz with an Artinis Dual Brite system and a Brite-24 cap (10 sources, 8 detectors, 22 channels) and downsampled to 10 Hz. The data were stored as SNIRF files with 48 wavelength-specific channels and converted to BIDS. Two experiments (31 and 30 recordings in the source archive) used the task-selftouch protocol with event markers for touch conditions, rest, and instructions.",
   "license": "CC-BY-SA-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Adam Enmalm": {
       "orcid": "0009-0005-6456-6294",
@@ -37,21 +37,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "self-touch"
+      "term": "functional near-infrared spectroscopy"
     },
     {
-      "term": "Touch",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014110"
+      "term": "self-touch"
     },
     {
       "term": "social touch"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "Touch Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -67,6 +67,11 @@
     },
     {
       "identifier": "10.1109/taffc.2025.3642367",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1109/TAFFC.2025.3642367",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
@@ -90,5 +95,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1143f5d732f3969f8f3a66b00cee6a530c33a5092740f8eaad786f28584ce82e"
+  "source_hash": "27cd96fa183ca9e39914cb14e689a45457dd2eb6e908949f49a176963a70c8a5"
 }
