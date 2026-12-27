@@ -1,3 +1,9 @@
+1.0.21	2026-12-27
+  - Removed sub-AEX28 (SNIRF object unavailable in nemar-s3 archive) and pruned its participants.tsv row; dataset now contains 60 participants and 60 SNIRF recordings.
+  - Marked 208 flat/partial-flat channels bad with status_description across 50 *_channels.tsv files.
+  - Removed legacy code/conversion/scripts/fnirs_bids/convert.py, cleaned dangling CHANGES references, trimmed participants.json, and regenerated regular-Git derivatives/neuralreport/.
+  - Reconciled README with 60 participants / 60 recordings, 48 channels at 10.0 Hz, experimental setup, and participant measure notes.
+
 1.0.19 2026-12-06
   - Removed auxiliary original source archives files and stale label-table references, and reconciled README to document that all 61 committed SNIRF recordings store MeasurementDate='unknown' and MeasurementTime='unknown'.
   - Version in dataset_description.json set to 1.0.19 (was 1.0.18).
