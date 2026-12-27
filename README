@@ -4,7 +4,7 @@
 
 BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of the `61`-participant self-touch fNIRS dataset (`https://osf.io/rmafj/`, `CC-BY-SA-4.0`), accompanying *IEEE Transactions on Affective Computing* (`https://doi.org/10.1109/taffc.2025.3642367`).
 
-- **Recording setup:** `61` raw SNIRF recordings (`sub-*/nirs/*_task-selftouch_nirs.snirf`), `48` channels per recording (`NIRSChannelCount = 48`) sampled at `10.0 Hz` (`SamplingFrequency = 10.0`).
+- **Recording setup:** `60` committed (`59` hydrated, `sub-AEX28` excluded) (`sub-*/nirs/*_task-selftouch_nirs.snirf`), `48` channels per recording (`NIRSChannelCount = 48`) sampled at `10.0 Hz` (`SamplingFrequency = 10.0`).
 - **Date treatment and omitted files:** All `61` committed BIDS SNIRF recordings (`sub-*/nirs/*_task-selftouch_nirs.snirf`) store `MeasurementDate = unknown` and `MeasurementTime = unknown`, while duplicate upstream SNIRF copies and auxiliary `sourcedata/` tables are omitted from the BIDS repository.
 
 ## Citation

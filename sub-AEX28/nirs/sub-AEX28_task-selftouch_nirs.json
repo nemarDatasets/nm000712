@@ -1,9 +1,0 @@
-{
-  "TaskName": "selftouch",
-  "SamplingFrequency": 10.0,
-  "NIRSChannelCount": 48,
-  "NIRSSourceOptodeCount": 10,
-  "NIRSDetectorOptodeCount": 8,
-  "RecordingDuration": 2507.8,
-  "RecordingType": "continuous"
-}
