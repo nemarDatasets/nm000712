@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
-  "description": "This dataset contains fNIRS recordings from 60 participants performing a self-touch task, used to investigate how touching and being touched interact during self-touch. Data are provided in BIDS-NIRS format (SNIRF) with 48 channels sampled at 10 Hz, together with trial events, channel quality annotations, and participant demographic and questionnaire measures. It is a BIDS conversion of a public OSF release accompanying a study on neural, behavioral, and physiological differences between self-touch and simultaneous giving and receiving of touch.",
-  "methods_description": "Continuous fNIRS signals were recorded (48 channels, 10 Hz, SNIRF 1.1) while participants performed a self-touch task. Trial onsets and conditions are stored in events files, and channel quality flags (e.g., flat channels) are documented in channels files.",
+  "description": "A BIDS-NIRS conversion of a functional near-infrared spectroscopy (fNIRS) dataset on self-touch, investigating touching-touched interactions. It includes 60 participants performing a self-touch task, recorded with 48 channels at 10 Hz in SNIRF format. Trial events, channel quality flags, and participant demographic and questionnaire measures are provided.",
+  "methods_description": "fNIRS signals were recorded continuously from 48 channels at 10 Hz while participants performed a self-touch task. Trial onsets and conditions are stored in events sidecar files, and channel quality (including flat or partially flat channels) is documented in channels.tsv.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,7 +51,7 @@
       "term": "functional near-infrared spectroscopy"
     },
     {
-      "term": "affective touch"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -90,5 +90,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b0dc5e2ec8918ef0d288e7436716d500416800c7ea3790706903549b1edf187c"
+  "source_hash": "1143f5d732f3969f8f3a66b00cee6a530c33a5092740f8eaad786f28584ce82e"
 }
