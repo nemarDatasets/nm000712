@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
-  "description": "A BIDS-NIRS conversion of a functional near-infrared spectroscopy (fNIRS) dataset on self-touch, in which participants simultaneously touch and are touched. It contains SNIRF recordings from about 60 participants, with 48 channels sampled at 10 Hz during a self-touch task. The data accompany a publication that compares the neural, behavioral, and physiological responses of self-touch with those of giving and receiving touch.",
-  "methods_description": "fNIRS recordings were acquired with 48 channels at a 10 Hz sampling rate during a self-touch task and stored in SNIRF 1.1 format. The recordings were converted to BIDS-NIRS. Measurement dates are recorded as unknown.",
+  "description": "This dataset contains fNIRS recordings from 60 participants performing a self-touch task, used to investigate how touching and being touched interact during self-touch. Data are provided in BIDS-NIRS format (SNIRF) with 48 channels sampled at 10 Hz, together with trial events, channel quality annotations, and participant demographic and questionnaire measures. It is a BIDS conversion of a public OSF release accompanying a study on neural, behavioral, and physiological differences between self-touch and simultaneous giving and receiving of touch.",
+  "methods_description": "Continuous fNIRS signals were recorded (48 channels, 10 Hz, SNIRF 1.1) while participants performed a self-touch task. Trial onsets and conditions are stored in events files, and channel quality flags (e.g., flat channels) are documented in channels files.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -48,10 +48,10 @@
       "term": "social touch"
     },
     {
-      "term": "affective touch"
+      "term": "functional near-infrared spectroscopy"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "affective touch"
     }
   ],
   "related_identifiers": [
@@ -90,5 +90,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8d5b79b093e105a3672efa1beb62a37eda668f6f80a240782bac3f70b68ec673"
+  "source_hash": "b0dc5e2ec8918ef0d288e7436716d500416800c7ea3790706903549b1edf187c"
 }
