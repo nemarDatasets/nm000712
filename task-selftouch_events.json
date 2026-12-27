@@ -8,7 +8,23 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "SNIRF marker name. The touch conditions follow the protocol in the study paper.",
+    "Levels": {
+      "Touch_self": "Stroking own forearm",
+      "Touch_other": "Receiving touch from the experimenter",
+      "Touch_active": "Stroking the experimenter’s forearm",
+      "Touch_object": "Touching a pillow",
+      "Touch_twt": "Giving and receiving touch simultaneously",
+      "Instructions_self": "Instructions for stroking own forearm",
+      "Instructions_other": "Instructions for receiving touch from the experimenter",
+      "Instructions_active": "Instructions for stroking the experimenter’s forearm",
+      "Instructions_object": "Instructions for touching a pillow",
+      "Instructions_twt": "Instructions for giving and receiving touch simultaneously",
+      "rest": "Rest interval",
+      "Video_start": "Start of the aquarium video",
+      "Task_commencing": "Task start marker",
+      "Run_over": "Run end marker"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"

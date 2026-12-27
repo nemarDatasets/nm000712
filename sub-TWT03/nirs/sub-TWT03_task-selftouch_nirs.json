@@ -5,5 +5,8 @@
   "NIRSSourceOptodeCount": 10,
   "NIRSDetectorOptodeCount": 8,
   "RecordingDuration": 2217.7,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "Artinis",
+  "ManufacturersModelName": "Dual Brite",
+  "TaskDescription": "Touching and receiving touch under the conditions described in README.md."
 }

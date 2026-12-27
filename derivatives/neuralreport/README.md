@@ -11,4 +11,4 @@ Automated signal quality and feasibility summary for `Understanding touching-tou
 - **Total Recording Duration**: 36.8430 hours
 - **Sampling Frequencies (Hz)**: 10.0
 - **Channel Counts**: {'min': 48, 'max': 48, 'median': 48.0, 'unique': [48]}
-- **Bad Channel Fraction**: 0.0833
+- **Bad Channel Fraction**: 0.0861

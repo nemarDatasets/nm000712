@@ -1,4 +1,3 @@
-# Conversion utilities
+# Software and provenance
 
-- `conversion/`: BIDS conversion scripts.
-- `summary.json`: conversion summary.
+The conversion directory preserves selected source files and inputs from the original 61-file conversion. The original driver, measurement inventory and OSF files are absent, so the archived run script cannot reproduce the conversion on its own. The configuration describes the original conversion before questionnaire enrichment. The conversion summary and aggregate QC results refer to that original scope. The processing directory contains a separate example analysis.

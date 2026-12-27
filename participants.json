@@ -1,68 +1,57 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "Unique BIDS participant label."
   },
   "group": {
-    "Description": "Group as given in the source"
+    "Description": "Experiment in the self-touch study.",
+    "Levels": {
+      "AEX": "Experiment 1, including the object condition",
+      "TWT": "Experiment 2, including simultaneous touching and receiving touch"
+    }
   },
   "aq_score": {
-    "Description": "AQ score, as given per participant by the source table (column 'AQ'); the deposit README line 33 lists AQ, MAIA and PDI as the questionnaire scores of this table ('Questionnaire...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'AQ'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
-  },
-  "maia_attention_regulation": {
-    "Description": "Score on the scale 'Attention Regulation' (source column 'Attention Regulation'), as given per participant by the source table; read as a scale of the MAIA (instrument identifie...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'Attention Regulation'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
-  },
-  "maia_body_listening": {
-    "Description": "Score on the scale 'Body Listening' (source column 'Body Listening'), as given per participant by the source table; read as a scale of the MAIA (instrument identified from the s...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'Body Listening'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
-  },
-  "maia_emotional_awareness": {
-    "Description": "Score on the scale 'Emotional Awareness' (source column 'Emotional Awareness'), as given per participant by the source table; read as a scale of the MAIA (instrument identified...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'Emotional Awareness'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
-  },
-  "maia_not_distracting": {
-    "Description": "Score on the scale 'Not-Distracting' (source column 'Not-Distracting'), as given per participant by the source table; read as a scale of the MAIA (instrument identified from the...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'Not-distracting'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
-  },
-  "maia_not_worrying": {
-    "Description": "Score on the scale 'Not-Worrying' (source column 'Not-Worrying'), as given per participant by the source table; read as a scale of the MAIA (instrument identified from the subsc...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'Not-worrying'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Description": "Autism Spectrum Quotient score."
   },
   "maia_noticing": {
-    "Description": "Score on the scale 'Noticing' (source column 'Noticing'), as given per participant by the source table; read as a scale of the MAIA (instrument identified from the subscale colu...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'Noticing'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Description": "Multidimensional Assessment of Interoceptive Awareness (MAIA), noticing."
+  },
+  "maia_not_distracting": {
+    "Description": "Multidimensional Assessment of Interoceptive Awareness (MAIA), not distracting."
+  },
+  "maia_not_worrying": {
+    "Description": "Multidimensional Assessment of Interoceptive Awareness (MAIA), not worrying."
+  },
+  "maia_attention_regulation": {
+    "Description": "Multidimensional Assessment of Interoceptive Awareness (MAIA), attention regulation."
+  },
+  "maia_emotional_awareness": {
+    "Description": "Multidimensional Assessment of Interoceptive Awareness (MAIA), emotional awareness."
   },
   "maia_self_regulation": {
-    "Description": "Score on the scale 'Self-Regulation' (source column 'Self-Regulation'), as given per participant by the source table; read as a scale of the MAIA (instrument identified from the...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'Self-regulation'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Description": "Multidimensional Assessment of Interoceptive Awareness (MAIA), self regulation."
   },
-  "maia_total": {
-    "Description": "MAIA total score, as given per participant by the source table (column 'MAIA total'); the deposit README line 33 lists AQ, MAIA and PDI as the questionnaire scores of this table...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'MAIA total'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+  "maia_body_listening": {
+    "Description": "Multidimensional Assessment of Interoceptive Awareness (MAIA), body listening."
   },
   "maia_trusting": {
-    "Description": "Score on the scale 'Trusting' (source column 'Trusting'), as given per participant by the source table; read as a scale of the MAIA (instrument identified from the subscale colu...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'Trusting'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Description": "Multidimensional Assessment of Interoceptive Awareness (MAIA), trusting."
   },
-  "pdi_conviction": {
-    "Description": "Score of the source column 'Conviction', as given per participant by the source table; read as the conviction dimension of the PDI (instrument identified from the subscale colum...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'Conviction'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
-  },
-  "pdi_distress": {
-    "Description": "Score of the source column 'Distress', as given per participant by the source table; read as the distress dimension of the PDI (instrument identified from the subscale column na...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'Distress'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
-  },
-  "pdi_preoccupation": {
-    "Description": "Score of the source column 'Preoccupation', as given per participant by the source table; read as the preoccupation dimension of the PDI (instrument identified from the subscale...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'Preoccupation'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
-  },
-  "pdi_total": {
-    "Description": "Score of the source column 'Grand_sum', as given per participant by the source table; read as the PDI grand total (instrument identified from the subscale column names; the sour...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'Grand_sum'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+  "maia_total": {
+    "Description": "Multidimensional Assessment of Interoceptive Awareness (MAIA), total."
   },
   "pdi_yes_count": {
-    "Description": "Score of the source column 'PDI (Yes/No)', as given per participant by the source table; read as the number of PDI items answered yes (meaning identified from the column name; t...",
-    "Source": "Per-participant values from the source table sourcedata/osf_rmafj/Data for analyses/questionnaires.csv (column 'PDI (Yes/No)'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Description": "Peters et al. Delusions Inventory (PDI), yes count."
+  },
+  "pdi_distress": {
+    "Description": "Peters et al. Delusions Inventory (PDI), distress."
+  },
+  "pdi_preoccupation": {
+    "Description": "Peters et al. Delusions Inventory (PDI), preoccupation."
+  },
+  "pdi_conviction": {
+    "Description": "Peters et al. Delusions Inventory (PDI), conviction."
+  },
+  "pdi_total": {
+    "Description": "Peters et al. Delusions Inventory (PDI), total."
   }
 }

@@ -1,23 +1,29 @@
+1.0.22	2026-12-27
+  - Documented the 60 retained SNIRFs, date treatment, experiment coverage and channel quality flags.
+  - Identified the 10 Hz derivative, Artinis hardware and study approval from the paper.
+  - Pinned OSF file version 1 at https://osf.io/rmafj and clarified participant measures and conversion provenance.
+  - Refreshed NeuralReport for the included recordings.
+
 1.0.21	2026-12-27
-  - Removed sub-AEX28 (SNIRF object unavailable in nemar-s3 archive) and pruned its participants.tsv row; dataset now contains 60 participants and 60 SNIRF recordings.
+  - Removed one experiment 1 recording (SNIRF object unavailable in nemar-s3 archive) and pruned its participants.tsv row; dataset now contains 60 participants and 60 SNIRF recordings.
   - Marked 208 flat/partial-flat channels bad with status_description across 50 *_channels.tsv files.
   - Removed legacy code/conversion/scripts/fnirs_bids/convert.py, cleaned dangling CHANGES references, trimmed participants.json, and regenerated regular-Git derivatives/neuralreport/.
   - Reconciled README with 60 participants / 60 recordings, 48 channels at 10.0 Hz, experimental setup, and participant measure notes.
 
-1.0.19 2026-12-06
+1.0.19	2026-12-06
   - Removed auxiliary original source archives files and stale label-table references, and reconciled README to document that all 61 committed SNIRF recordings store MeasurementDate='unknown' and MeasurementTime='unknown'.
   - Version in dataset_description.json set to 1.0.19 (was 1.0.18).
 
-1.0.18 2026-12-04
-  - Repack all 61 BIDS SNIRFs with MeasurementDate/Time='unknown' and BIDS sub-* SubjectID, and omit native SNIRFs and subject_map.tsv from original source archives.
+1.0.18	2026-12-04
+  - Repack all 61 BIDS SNIRFs with MeasurementDate/Time='unknown' and BIDS sub-* SubjectID, and omit native SNIRFs and auxiliary files from original source archives.
 
-1.0.17 2026-12-02
+1.0.17	2026-12-02
   - repaired false no-licence boilerplate in README for open SPDX licence.
   - updated the upstream source README heading to reflect privacy-screened subset and edits.
   - removed phantom PNG reference from code/qc/README.
   - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
 
-1.0.16 2026-12-02
+1.0.16	2026-12-02
   - Enrichment: Name 'Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy' -> author title.
   - Enrichment: HowToAcknowledge citation.
   - Enrichment: README citation section.
@@ -25,47 +31,65 @@
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
 
-1.0.15 2026-11-29
+1.0.15	2026-11-29
   - Name set to the upstream title "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy" (it was "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)").
   - SNIRF metadata scrubbed in 122 BIDS recording(s): MeasurementDate set to 1 January of the recording year (122 tag(s) over tree and archives). Signal data unchanged.
   - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png).
   - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
-1.0.14 2026-11-29
+1.0.14	2026-11-29
   - 2026-11-21: Name set to "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)" (it was "fNIRS of touching oneself, being touched by another and touching an object during self-touch tasks (Enmalm et al. 2023)"); this is the Name of the first upload.
   - 2026-11-21: dataset_description.json: EthicsApprovals added.
-  - README: section "Files in this dataset" added with the counts taken from the files; the Participants section now lists the 16 columns participants.tsv has (it said only group was given and that the questionnaire scores were not copied); the dataset's paper (doi:10.1109/taffc.2025.3642367) named where the README still said no paper was identified; the subject-mapping sentence corrected (sourcedata label table).
+  - README: section "Files in this dataset" added with the counts taken from the files; the Participants section now lists the 16 columns participants.tsv has (it said only group was given and that the questionnaire scores were not copied); the dataset's paper (doi:10.1109/taffc.2025.3642367) named where the README still said no paper was identified.
   - ReferencesAndLinks: removed doi:10.1093/oxfordhb/9780198827474.013.41, a handbook chapter on fNIRS by another author (Lloyd-Fox, 2020) that was listed as a candidate paper and is not about this dataset.
   - README title set to the dataset Name (it gave an earlier name, "fNIRS of touching oneself, being touched by another and touching an object during self-touch tasks (Enmalm et al. 2023)").
   - CHANGES: every version now carries the date on which it was first recorded in this repository; names of internal work steps and people removed from the descriptions.
   - Version in dataset_description.json set to 1.0.14.
   - No data file changed.
 
-1.0.13 2026-11-19
+1.0.13	2026-11-19
   - dataset_description.json: ReferencesAndLinks gains the dataset's own paper (https://doi.org/10.1109/taffc.2025.3642367).
   - Addition to the 1.0.11 correction: the generator script code/conversion/scripts/fnirs_bids/dataset_text.py also keeps its original wording as tooling provenance.
 
-1.0.12 2026-11-19
+1.0.12	2026-11-19
   - the paper verification summary: the dataset's own paper recorded (doi:10.1109/taffc.2025.3642367), association confirmed.
   - Correction to 1.0.11: only the notes in review notes were changed; the generator scripts under pipeline scripts keep their original wording as tooling provenance.
 
-1.0.11 2026-11-19
+1.0.11	2026-11-19
   - Removed the remaining notes that described this dataset as unpublished (the upstream source README, code/ notes); the licence of the source permits redistribution
 
-1.0.10 2026-11-18
+1.0.10	2026-11-18
   - the upstream licence notice: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
-1.0.9 2026-11-18
+1.0.9	2026-11-18
   - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC-BY-SA-4.0 text).
 
-1.0.8 2026-11-18
+1.0.8	2026-11-18
   - README: the 'BIDS deposit, pre-release' wording replaced; the licence of the source permits redistribution.
   - dataset_description.json: GeneratedBy no longer describes the conversion as made for a BIDS deposit.
 
-1.0.7 2026-11-17
+1.0.7	2026-11-17
   - Removed the outdated README note saying that original files are not included under original source archives; signal data were not changed
 
-1.0.6 2026-11-14
+1.0.6	2026-11-14
   - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS of touching oneself, being touched by another and touching an object during self-touch tasks (Enmalm et al. 2023).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+
+1.0.5	2026-11-13
+  - Edited paper matching notes.
+
+1.0.4	2026-11-11
+  - Added questionnaire scores to the participant table.
+
+1.0.3	2026-11-09
+  - Added a report on the literature search.
+
+1.0.2	2026-11-05
+  - Updated conversion and processing utilities.
+
+1.0.1	2026-11-05
+  - Added source files, conversion code and quality checks.
+
+1.0.0	2026-11-05
+  - Initial BIDS-NIRS conversion.

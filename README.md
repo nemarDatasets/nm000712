@@ -1,0 +1,29 @@
+# Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)
+
+This BIDS-NIRS derivative contains 60 continuous fNIRS intensity recordings from 60 participants, one SNIRF file per participant. The study acquired signals at 50 Hz. The OSF files already contain downsampled data at 10 Hz, totaling 36.843 hours. The study's later optical-density and hemoglobin analyses are outside this deposit.
+
+## Source
+
+Adam Enmalm, Trinh Nguyen and Rebecca Boehme released the data at https://osf.io/rmafj under CC-BY-SA-4.0 (see LICENSE). Source version 1 refers to the individual files in the OSF Snirf-data folder. The associated paper is available at https://doi.org/10.1109/TAFFC.2025.3642367.
+
+OSF lists 61 recordings, 31 from experiment 1 and 30 from experiment 2. This copy includes 30 from each. One experiment 1 recording was unavailable in the archive used for this revision. The paper separately reports excluding one participant for low signal quality. The matching totals do not establish that the same participant was omitted.
+
+The current tree excludes duplicate native recordings, the video stimulus and the original analysis tables. The participant table retains group and questionnaire scores from the study. Both MeasurementDate and MeasurementTime are set to `unknown` in each included SNIRF. The BIDS conversion uses participant labels in the recording headers.
+
+## Task and events
+
+`task-selftouch` covers the touch protocol in both experiments. The group labels AEX and TWT denote experiments 1 and 2 respectively. In both, participants stroked their own forearm (Touch_self), stroked the experimenter's forearm (Touch_active) or received touch (Touch_other). Experiment 1 added touching a pillow (Touch_object). Experiment 2 added giving and receiving touch simultaneously (Touch_twt).
+
+The 60 events tables contain 8,281 markers including instructions, rest, video and block boundaries. The source gives end markers (Run_over) a duration that sometimes extends beyond the final sample. Treat them as boundaries when extracting epochs.
+
+## Instrument and channel quality
+
+The paper describes an Artinis Dual Brite system with a Brite-24 cap, 10 sources, 8 detectors and 22 channels. Each file stores 48 wavelength-specific amplitude channels from 24 source-detector pairs. Both wavelengths of S1–D1 and S6–D5 are marked bad throughout the dataset, leaving 22 other pairs. Eight additional wavelength channels are flagged across two recordings. The channel tables retain all signals and mark 248 of 2,880 entries bad, including 40 flat and 208 flat or partially flat entries. The stored wavelength pairs are 759 and 840 nm or 760.5 and 841 nm.
+
+The current quality report is in `derivatives/neuralreport/report.html`. The aggregate conversion and quality summaries under `code/` describe the original 61-file conversion.
+
+## Ethics
+
+Enmalm and colleagues report in the Methods section of the [study paper](https://doi.org/10.1109/TAFFC.2025.3642367) (p. 993).
+
+> This study was conducted in accordance with the principles of the Declaration of Helsinki and approved by the Swedish Ethical Review Authority (Approval number 2022-04267-01). All participants provided written consent prior to the start of the experiment.

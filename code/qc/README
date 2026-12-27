@@ -1,4 +1,6 @@
-# Quality checks of this copy (enrich lane, qc.py)
+# Original conversion quality checks
+
+These aggregate results and the two JSON summaries cover the initial 61-file conversion. The recording table retains only the 60 included files. Its statistics use the original cohort as reference. See the root README for the current inventory and channel flags.
 
 ## Units (units.json)
 

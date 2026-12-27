@@ -1,7 +1,7 @@
 {
   "Name": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-SA-4.0",
   "Authors": [
     "Adam Enmalm",
@@ -9,26 +9,29 @@
     "Rebecca Boehme"
   ],
   "ReferencesAndLinks": [
-    "https://osf.io/rmafj/",
-    "https://doi.org/10.1109/taffc.2025.3642367"
+    "https://doi.org/10.1109/TAFFC.2025.3642367"
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "Homer",
+      "Version": "3",
+      "Description": "The study reports downsampling from 50 Hz to 10 Hz in its MATLAB and Homer 3 processing workflow."
+    },
+    {
+      "Name": "fnirs_bids",
       "Version": "f39c2bb7ec",
-      "CodeURL": "https://github.com/nemarDatasets/nm000712/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "BIDS conversion of the 10 Hz OSF intensity recordings. Measurement dates and times were subsequently replaced with unknown."
     }
   ],
   "SourceDatasets": [
     {
-      "URL": "https://osf.io/rmafj/",
+      "URL": "https://osf.io/rmafj",
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite \"Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)\" (https://osf.io/rmafj/) and the associated study (https://doi.org/10.1109/taffc.2025.3642367).",
-  "Version": "1.0.21",
+  "HowToAcknowledge": "Please cite Enmalm, Nguyen and Boehme, Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS) (https://osf.io/rmafj, SNIRF file version 1), and the associated article (https://doi.org/10.1109/TAFFC.2025.3642367).",
+  "Version": "1.0.22",
   "EthicsApprovals": [
-    "Swedish Ethical Review Authority (Approval number 2022-04267-01)"
+    "This study was conducted in accordance with the principles of the Declaration of Helsinki and approved by the Swedish Ethical Review Authority (Approval number 2022-04267-01). All participants provided written consent prior to the start of the experiment."
   ]
 }
