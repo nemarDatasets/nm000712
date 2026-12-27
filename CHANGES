@@ -70,7 +70,7 @@
 1.0.4 2026-11-11
   - Enrichment, additions only: nothing already in the dataset was changed.
   - participants.tsv: column(s) aq_score, maia_noticing, maia_not_distracting, maia_not_worrying, maia_attention_regulation, maia_emotional_awareness, maia_self_regulation, maia_body_listening, maia_trusting, maia_total, pdi_yes_count, pdi_distress, pdi_preoccupation, pdi_conviction, pdi_total added from per-participant source tables; descriptions in participants.json.
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+  - Provenance (inputs, sha256s, code version): processing summary.
 
 1.0.3 2026-11-09
   - Paper/report match: the paper verification summary (match.json: the match made against commit 596407b13d6e; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
