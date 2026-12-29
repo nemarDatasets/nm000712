@@ -22,9 +22,11 @@ The 60 events tables contain 8,281 markers including instructions, rest, video a
 
 ## Instrument and channel quality
 
-The paper describes an Artinis Dual Brite system with a Brite-24 cap, 10 sources, 8 detectors and 22 channels. Each file stores 48 wavelength-specific amplitude channels from 24 source-detector pairs. Both wavelengths of S1–D1 and S6–D5 are marked bad throughout the dataset, leaving 22 other pairs. Eight additional wavelength channels are flagged across two recordings. The channel tables retain all signals and mark 248 of 2,880 entries bad, including 40 flat and 208 flat or partially flat entries. The stored wavelength pairs are 759 and 840 nm or 760.5 and 841 nm.
+The paper describes an Artinis Dual Brite system with a Brite-24 cap, 10 sources, 8 detectors and 22 channels. Each file stores 48 wavelength-specific amplitude channels from 24 source-detector pairs. Both wavelengths of S1–D1 and S6–D5 are marked bad throughout the dataset, leaving 22 other pairs. Eight additional wavelength channels are flagged across two recordings. The channel tables retain all signals and mark 266 of 2,880 entries bad: 40 flat, 208 flat or partially flat and 18 saturated entries. The stored wavelength pairs are 759 and 840 nm or 760.5 and 841 nm.
 
 The current quality report is in `derivatives/neuralreport/report.html`. The aggregate conversion and quality summaries under `code/` describe the original 61-file conversion.
+
+Eighteen of these entries, in three recordings, are saturated: the signal stands at its upper limit for at least half of the time. They are S3-D3 at both wavelengths in sub-AEX02, S3-D3 at 759 nm in sub-AEX06, and in sub-TWT08 S1-D2, S4-D2, S4-D4, S5-D4, S6-D6, S8-D7 and S9-D8 at both wavelengths and S8-D6 at 760 nm. S3-D3 at 840 nm in sub-AEX06 and S10-D7 in sub-TWT08 reach the limit for a part of the time and stay good. Check them before use.
 
 ## Ethics
 

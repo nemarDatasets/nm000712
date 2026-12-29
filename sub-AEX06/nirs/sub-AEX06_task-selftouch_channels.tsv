@@ -6,7 +6,7 @@ S1_D2 759	NIRSCWAMPLITUDE	S1	D2	759.0	n/a	good	n/a
 S3_D2 759	NIRSCWAMPLITUDE	S3	D2	759.0	n/a	good	n/a
 S4_D2 759	NIRSCWAMPLITUDE	S4	D2	759.0	n/a	good	n/a
 S2_D3 759	NIRSCWAMPLITUDE	S2	D3	759.0	n/a	good	n/a
-S3_D3 759	NIRSCWAMPLITUDE	S3	D3	759.0	n/a	good	n/a
+S3_D3 759	NIRSCWAMPLITUDE	S3	D3	759.0	n/a	bad	saturated: signal at the upper limit for at least half of the recording
 S5_D3 759	NIRSCWAMPLITUDE	S5	D3	759.0	n/a	good	n/a
 S3_D4 759	NIRSCWAMPLITUDE	S3	D4	759.0	n/a	good	n/a
 S4_D4 759	NIRSCWAMPLITUDE	S4	D4	759.0	n/a	good	n/a
