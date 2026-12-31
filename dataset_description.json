@@ -33,5 +33,6 @@
   "Version": "1.0.22",
   "EthicsApprovals": [
     "This study was conducted in accordance with the principles of the Declaration of Helsinki and approved by the Swedish Ethical Review Authority (Approval number 2022-04267-01). All participants provided written consent prior to the start of the experiment."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000712"
 }
