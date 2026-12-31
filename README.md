@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000712-blue)](https://doi.org/10.82901/nemar.nm000712)
+
 # Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)
 
 This BIDS-NIRS derivative contains 60 continuous fNIRS intensity recordings from 60 participants, one SNIRF file per participant. The study acquired signals at 50 Hz. The OSF files already contain downsampled data at 10 Hz, totaling 36.843 hours. The study's later optical-density and hemoglobin analyses are outside this deposit.
