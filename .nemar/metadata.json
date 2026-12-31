@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Understanding touching-touched interactions in self-touch using functional near-infrared spectroscopy (fNIRS)",
-  "description": "A BIDS-NIRS derivative of continuous fNIRS intensity recordings from 60 participants performing a self-touch protocol. Participants stroked their own forearm, stroked the experimenter's forearm, or received touch. Experiment 1 added touching a pillow, and experiment 2 added simultaneous giving and receiving of touch. Recordings were downsampled to 10 Hz and converted to BIDS from the OSF source deposit, with channel quality annotations and event tables.",
-  "methods_description": "Signals were acquired at 50 Hz with an Artinis Dual Brite system and a Brite-24 cap (10 sources, 8 detectors, 22 channels) at two wavelengths. They were downsampled to 10 Hz using MATLAB and Homer 3, then converted to BIDS SNIRF files. Channel quality was flagged for flat and saturated signals.",
+  "description": "A BIDS-NIRS derivative of 60 continuous fNIRS intensity recordings, one per participant, from two experiments on self-touch and touching-touched interactions. Participants stroked their own forearm, stroked the experimenter's forearm, or received touch. Experiment 1 added touching a pillow and experiment 2 added giving and receiving touch simultaneously. Recordings are downsampled to 10 Hz and include channel quality annotations, event timing, and optode layout.",
+  "methods_description": "Data were acquired with an Artinis Dual Brite system and a Brite-24 cap (10 sources, 8 detectors, 22 channels, 48 wavelength-specific channels at about 760 and 840 nm) at 50 Hz and downsampled to 10 Hz. Participants performed a touch protocol with self-touch, active touch, received touch, and object or simultaneous touch conditions. The recordings were converted to BIDS from SNIRF files.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -48,13 +48,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D014110"
     },
     {
-      "term": "SNIRF"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -70,11 +69,6 @@
     },
     {
       "identifier": "10.1109/taffc.2025.3642367",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1109/TAFFC.2025.3642367",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
@@ -98,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2c495833261e094bfc972de1fab1d613030bc70991387ed75a3358c1f74a6c28"
+  "source_hash": "744ef7c6d8d30e8c46ac13bef73bd92a180fa210058a5db956d554d0e720ac97"
 }
